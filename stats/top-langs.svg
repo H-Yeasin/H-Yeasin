@@ -2,21 +2,21 @@
   <rect x="0" y="0" width="430" height="292" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
   <text x="20" y="32" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#F0F6FC">Top Languages</text>
   <text x="20" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C9D1D9">PHP</text>
-  <rect x="130" y="57" width="95.1084996135238" height="16" rx="3" fill="#4F5D95"/>
-  <text x="233.1084996135238" y="70" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">41.4%</text>
+  <rect x="130" y="57" width="95.11099553632137" height="16" rx="3" fill="#4F5D95"/>
+  <text x="233.11099553632135" y="70" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">41.4%</text>
   <text x="20" y="106" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C9D1D9">Dart</text>
-  <rect x="130" y="93" width="58.45254454018875" height="16" rx="3" fill="#00B4AB"/>
-  <text x="196.45254454018874" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">25.4%</text>
+  <rect x="130" y="93" width="58.447493922383046" height="16" rx="3" fill="#00B4AB"/>
+  <text x="196.44749392238305" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">25.4%</text>
   <text x="20" y="142" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C9D1D9">TypeScript</text>
-  <rect x="130" y="129" width="34.7047751281097" height="16" rx="3" fill="#3178C6"/>
-  <text x="172.7047751281097" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">15.1%</text>
+  <rect x="130" y="129" width="34.70568588203578" height="16" rx="3" fill="#3178C6"/>
+  <text x="172.70568588203577" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">15.1%</text>
   <text x="20" y="178" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C9D1D9">Kotlin</text>
-  <rect x="130" y="165" width="20.002886643191818" height="16" rx="3" fill="#A97BFF"/>
-  <text x="158.00288664319183" y="178" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">8.7%</text>
+  <rect x="130" y="165" width="20.003411576935832" height="16" rx="3" fill="#A97BFF"/>
+  <text x="158.00341157693583" y="178" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">8.7%</text>
   <text x="20" y="214" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C9D1D9">HTML</text>
-  <rect x="130" y="201" width="16.298607731432444" height="16" rx="3" fill="#E34C26"/>
-  <text x="154.29860773143244" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">7.1%</text>
+  <rect x="130" y="201" width="16.29903545415723" height="16" rx="3" fill="#E34C26"/>
+  <text x="154.29903545415723" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">7.1%</text>
   <text x="20" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C9D1D9">Python</text>
-  <rect x="130" y="237" width="5.432686343553482" height="16" rx="3" fill="#3572A5"/>
-  <text x="143.43268634355348" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">2.4%</text>
+  <rect x="130" y="237" width="5.433377628166743" height="16" rx="3" fill="#3572A5"/>
+  <text x="143.43337762816674" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#8B949E">2.4%</text>
 </svg>
